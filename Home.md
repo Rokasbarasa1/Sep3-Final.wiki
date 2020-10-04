@@ -1,0 +1,3 @@
+Hello, Documentation for the project can be found in the "Documentation" folder. The project report focuses on what we were able to deliver and the process report focuses on how our team worked and methodologies.
+
+This repository was created due to experimentation with branches in our last repository. In other words, we fucked up our old repository and did not have the time and energy to fix it so we created a new one and moved everything here.
