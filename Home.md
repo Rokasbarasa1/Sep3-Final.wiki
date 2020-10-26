@@ -1,4 +1,5 @@
-About the project 
+About the project.
+
 The goal of the project was to create an employee and shift planning system, which would
 make it easy for company managers and employees to have an overview of their coming shifts,
 and to manage them.
